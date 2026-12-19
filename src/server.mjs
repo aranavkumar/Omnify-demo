@@ -92,12 +92,14 @@ async function review(db,id,x,m,user) {
     return (await tx.query(detail+' WHERE id=$1',[id])).rows[0];
   });
 }
-export async function service({seed=true}={}){
+export async function service({seed=true,publicHost}={}){
+  if(publicHost!==undefined&&(!/^(?:[a-z0-9][a-z0-9-]{0,62}\.)+[a-z]{2,63}$/.test(publicHost)||publicHost.length>253))
+    throw Error('Expected one public HTTPS hostname');
   const {model,report,version,cases}=loadArtifact();
   const db=await openDB();
   let ui;
   try {
-    ui=consoleHandler({readBody,send,fail,model,db});
+    ui=consoleHandler({readBody,send,fail,model,db,publicHost});
     // Send only the synthetic intake fields through the same path as new tickets.
     if(seed)await db.transaction(async tx=>{
       for(const {intake} of cases) {
@@ -120,7 +122,7 @@ export async function service({seed=true}={}){
       }
       const user=await ui(req,res,path);
       if(res.writableEnded)return;
-      if(!user)fail(401,'Bearer token required');
+      if(!user)fail(401,'Sign in to continue');
       if(user.territory){
         if(method==='GET'&&path==='/api/v1/changes')return send(res,200,{revision});
         if(method==='GET'&&path==='/api/v1/work')return send(res,200,await board(db,user,new URLSearchParams(req.url.split('?')[1]),fail));

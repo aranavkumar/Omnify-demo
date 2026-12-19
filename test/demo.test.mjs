@@ -89,3 +89,26 @@ test('the walkthrough hands DEMO-008 to Billing and resets on restart',async t=>
   assert.equal(original.events.length,0);
   assert.equal(original.feedback,null);
 });
+
+test('hosted demo accepts its HTTPS origin only and sets a secure cookie',async t=>{
+  const {request}=await import('node:http');
+  const publicHost='omnify-demo.example.org';
+  const app=await service({publicHost});
+  t.after(()=>app.close());
+  app.server.listen(0,'127.0.0.1');await once(app.server,'listening');
+  const send=(host,origin)=>new Promise((resolve,reject)=>{
+    const req=request({hostname:'127.0.0.1',port:app.server.address().port,method:'POST',
+      path:'/api/v1/session',headers:{host,'x-omnify':'console','content-type':'application/json',...(origin?{origin}:{})}},
+      res=>{res.resume();resolve(res)});
+    req.on('error',reject);
+    req.end(JSON.stringify({employeeId:'TPCODL-10427',password:'123',role:'care'}));
+  });
+  const origin='https://'+publicHost;
+  for(const other of [undefined,'http://'+publicHost,'https://other.example.org']){
+    assert.equal((await send(publicHost,other)).statusCode,403);
+  }
+  assert.equal((await send('localhost',origin)).statusCode,403);
+  const r=await send(publicHost,origin);
+  assert.equal(r.statusCode,200);
+  assert.match(r.headers['set-cookie'][0],/HttpOnly; SameSite=Strict;.*; Secure/);
+});

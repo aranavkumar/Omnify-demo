@@ -29,7 +29,7 @@ const form=`<section class="form-wrap">
   <form id="login" method="post">
     <div class="eyebrow"><i></i> PseudoDev · Demo only</div>
     <h1>Employee login</h1>
-    <p>Demo ID <b>TPCODL-10427</b> · Password <b>123</b></p>
+    <p>Demo ID <b>TPCODL-10427</b> · Password <b>123</b><br>Shared demo. Use fictional information only.</p>
     <label for="employee">Employee ID</label>
     <div class="input">${icon('user-round')}<input type="text" autocomplete="off" maxlength="80" name="employeeId" id="employee" required placeholder="Enter employee ID" autocapitalize="characters" spellcheck="false"></div>
     <label for="password">Password</label>

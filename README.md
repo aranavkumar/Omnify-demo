@@ -17,7 +17,13 @@ npm start
 
 Open [Omnify on localhost](http://127.0.0.1:8790/) and choose **Employee login**. Use the shared demo ID `TPCODL-10427` and password `123`, then select a role.
 
-The server listens on the local computer only. Use fictional information in every field, including notes. Stop the server with Ctrl+C and run `npm start` again to restore the original 100 cases. Refreshing a tab preserves changes while the server is running.
+By default the server listens on the local computer only. Use fictional information in every field, including notes. Stop the server with Ctrl+C and run `npm start` again to restore the original 100 cases. Refreshing a tab preserves changes while the server is running.
+
+## Hosted demo
+
+[The Render Blueprint](render.yaml) runs one free Node.js web service in Singapore. Render supplies the public hostname and port. The app accepts changes only from the matching HTTPS origin. The build runs the tests before startup. Deploy updates manually from the main branch.
+
+Everyone with the hosted link uses the same temporary workspace. Keep all notes fictional. If the service sleeps or restarts, sign in again to start with the original cases. Allow about a minute for the first visit after a period of inactivity.
 
 ## Try a handoff
 
@@ -34,7 +40,7 @@ For a second scenario, use **Emergency triage** to inspect an alert. The **Regul
 - [The decision engine](ml/runtime/model.mjs) scores intake fields, checks recent reports in the same section and flags possible outages. Officers review suggestions. Expected outcomes are used only for [evaluation](ml/evaluation/evaluate.mjs).
 - [The workflow service](src/workflow.mjs) applies role and area restrictions and records actions in an in-memory PGlite database. No external database, DISCOM connection, private training weights or utility records are required.
 
-Scores describe this simulation only. The time limits are illustrative. The shared login is intended for local demonstrations only.
+Scores describe this simulation only. The time limits are illustrative. The shared login is intended for synthetic demonstrations only.
 
 ## Verify or rebuild
 

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: pseudodev-omnify-demo
+    runtime: node
+    region: singapore
+    plan: free
+    branch: main
+    buildCommand: npm ci --ignore-scripts && npm test
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: "off"

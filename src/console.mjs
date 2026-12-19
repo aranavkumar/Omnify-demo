@@ -37,7 +37,7 @@ function icons(){
   return '<svg xmlns="http://www.w3.org/2000/svg">'+body+'</svg>';
 }
 
-export function consoleHandler({readBody,send,fail,model,db}){
+export function consoleHandler({readBody,send,fail,model,db,publicHost}){
   const mode='replay';
   const sessions=new Map(),assets=new Map();
   const clean=()=>{for(const [id,s] of sessions)if(s.expires<=Date.now())sessions.delete(id)};
@@ -49,7 +49,8 @@ export function consoleHandler({readBody,send,fail,model,db}){
   const handler=async (req,res,path)=>{
     const host=req.headers.host;
     const local=/^(127\.0\.0\.1|localhost)(:\d+)?$/.test(host);
-    if(!local)fail(403,'Unknown console host');
+    if(publicHost?host!==publicHost:!local)fail(403,'Unknown console host');
+    if(publicHost)res.setHeader('Strict-Transport-Security','max-age=31536000');
     if(req.method==='GET'&&(Object.hasOwn(staticFiles,path)||path==='/icons.svg')){
       if(!assets.has(path)){
         const [file,mime]=staticFiles[path]??[null,'image/svg+xml'];
@@ -65,9 +66,11 @@ export function consoleHandler({readBody,send,fail,model,db}){
     const slot=req.headers['x-gs-tab']??'';
     if(slot&&!/^[a-f0-9]{24}$/.test(slot))fail(400,'Invalid browser tab');
     const cookieName=cookieBase+(slot?'_'+slot:'');
-    const cookie=(id,age)=>cookieName+'='+id+'; HttpOnly; SameSite=Strict; Path=/api/v1; Max-Age='+age;
+    const cookie=(id,age)=>cookieName+'='+id+'; HttpOnly; SameSite=Strict; Path=/api/v1; Max-Age='+age+(publicHost?'; Secure':'');
     const sid=(req.headers.cookie??'').split(/;\s*/).find(v=>v.startsWith(cookieName+'='))?.split('=')[1];
-    const expectedOrigin='http://'+host;
+    const expectedOrigin=publicHost?'https://'+publicHost:'http://'+host;
+    if(publicHost&&req.method!=='GET'&&req.headers.origin!==expectedOrigin)
+      fail(403,'Use the demo website to make changes');
     const browser=req.headers['x-omnify']==='console'&&
       (req.headers.origin===expectedOrigin||!req.headers.origin)
       &&(!req.headers['sec-fetch-site']||req.headers['sec-fetch-site']==='same-origin');
