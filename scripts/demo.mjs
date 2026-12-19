@@ -4,7 +4,7 @@ import {service} from '../src/server.mjs';
 const port=Number(process.env.PORT||8790);
 if(!Number.isInteger(port)||port<1||port>65535)throw Error('Invalid port');
 const publicHost=process.env.RENDER_EXTERNAL_HOSTNAME||process.env.DEMO_HOST||undefined;
-const app=await service({publicHost});
+const app=await service({publicHost,native:Boolean(process.env.RENDER_EXTERNAL_HOSTNAME)});
 try {
   app.server.listen(port,publicHost?'0.0.0.0':'127.0.0.1');
   await once(app.server,'listening');

@@ -92,11 +92,11 @@ async function review(db,id,x,m,user) {
     return (await tx.query(detail+' WHERE id=$1',[id])).rows[0];
   });
 }
-export async function service({seed=true,publicHost}={}){
+export async function service({seed=true,publicHost,native=false}={}){
   if(publicHost!==undefined&&(!/^(?:[a-z0-9][a-z0-9-]{0,62}\.)+[a-z]{2,63}$/.test(publicHost)||publicHost.length>253))
     throw Error('Expected one public HTTPS hostname');
   const {model,report,version,cases}=loadArtifact();
-  const db=await openDB();
+  const db=await openDB({native});
   let ui;
   try {
     ui=consoleHandler({readBody,send,fail,model,db,publicHost});

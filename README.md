@@ -38,7 +38,7 @@ For a second scenario, use **Emergency triage** to inspect an alert. The **Regul
 - [The simulator and training script](ml/train.py) generate 3,600 temporary training examples in memory. A different random seed and date range produce [the 100 demo complaints](data/complaints.json). All identifiers, service areas and outcomes are fictional.
 - [The model file](ml/synthetic.json) contains trees fitted only on the simulated training examples. CatBoost, LightGBM and XGBoost vote through averaged class probabilities. Additional LightGBM models estimate subtype, office, emergency risk, resolution times and billing delay risk.
 - [The decision engine](ml/runtime/model.mjs) scores intake fields, checks recent reports in the same section and flags possible outages. Officers review suggestions. Expected outcomes are used only for [evaluation](ml/evaluation/evaluate.mjs).
-- [The workflow service](src/workflow.mjs) applies role and area restrictions and records actions in an in-memory PGlite database. No external database, DISCOM connection, private training weights or utility records are required.
+- [The workflow service](src/workflow.mjs) applies role and area restrictions and records actions in a temporary database. Local runs use in-memory PGlite. Render runs native PostgreSQL on a private Unix socket to fit the free instance’s memory limit. No external database, DISCOM connection, private training weights or utility records are required.
 
 Scores describe this simulation only. The time limits are illustrative. The shared login is intended for synthetic demonstrations only.
 
