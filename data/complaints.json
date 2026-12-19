@@ -1,0 +1,2006 @@
+[
+  {
+    "intake": {
+      "complaint_id": "DEMO-001",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "00:03:54",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 02",
+      "section_name": "Demo Section 03"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 16.923
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-002",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "02:50:46",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 06",
+      "section_name": "Demo Section 11"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Service connection",
+      "hours": 4.81
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-003",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "05:00:00",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 01"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 6.285
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-004",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "05:02:00",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 01"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 11.761
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-005",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "05:04:00",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 01"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 15.837
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-006",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "05:06:00",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 01"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Local feeder",
+      "hours": 13.361
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-007",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "08:23:26",
+      "source": "Fuse Call Centre",
+      "category": "Commercial",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 05"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 6.637
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-008",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "08:27:54",
+      "source": "Chat Bot",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 06"
+    },
+    "expected": {
+      "type": "Billing Matters",
+      "office": "Billing Group",
+      "subtype": "Incorrect amount",
+      "hours": 13.905
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-009",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "11:38:18",
+      "source": "Call Centre",
+      "category": "Commercial",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 01"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Service connection",
+      "hours": 4.427
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-010",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "11:56:27",
+      "source": "Mobile Application",
+      "category": "Industry",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 16"
+    },
+    "expected": {
+      "type": "Meter Reading",
+      "office": "Billing Group",
+      "subtype": "Missed reading",
+      "hours": 32.938
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-011",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "13:16:39",
+      "source": "Call Centre",
+      "category": "Agriculture",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 06",
+      "section_name": "Demo Section 12"
+    },
+    "expected": {
+      "type": "Billing Matters",
+      "office": "Billing Group",
+      "subtype": "Payment update",
+      "hours": 17.284
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-012",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "14:11:51",
+      "source": "WhatsApp",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 14"
+    },
+    "expected": {
+      "type": "Meter Management",
+      "office": "Meter Management Group",
+      "subtype": "Display fault",
+      "hours": 22.756
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-013",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "15:19:06",
+      "source": "Chat Bot",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 08"
+    },
+    "expected": {
+      "type": "Billing Matters",
+      "office": "Billing Group",
+      "subtype": "Payment update",
+      "hours": 11.972
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-014",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "15:36:18",
+      "source": "Mobile Application",
+      "category": "Commercial",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 02"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Low voltage",
+      "hours": 21.236
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-015",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "15:43:03",
+      "source": "E-Mail",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 13"
+    },
+    "expected": {
+      "type": "Meter Reading",
+      "office": "Billing Group",
+      "subtype": "Missed reading",
+      "hours": 26.607
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-016",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "17:04:31",
+      "source": "Social Media",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 05",
+      "section_name": "Demo Section 09"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Low voltage",
+      "hours": 8.907
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-017",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "17:51:23",
+      "source": "Call Centre",
+      "category": "Commercial",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 15"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 10.121
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-018",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "20:14:06",
+      "source": "Demo Safety Line",
+      "category": "Commercial",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 02",
+      "section_name": "Demo Section 04",
+      "reported_emergency": true
+    },
+    "expected": {
+      "type": "Emergency",
+      "office": "Section Office",
+      "subtype": "Sparking line",
+      "hours": 2.422
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-019",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "23:28:39",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 05",
+      "section_name": "Demo Section 10"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 11.361
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-020",
+      "complaint_date": "2031-02-01",
+      "complaint_time": "23:41:34",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 07"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 1.313
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-021",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "01:11:38",
+      "source": "Social Media",
+      "category": "Commercial",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 08"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Voltage fluctuation",
+      "hours": 20.197
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-022",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "01:12:46",
+      "source": "Call Centre",
+      "category": "Agriculture",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 06",
+      "section_name": "Demo Section 12"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 8.828
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-023",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "03:04:11",
+      "source": "Customer Care Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 05",
+      "section_name": "Demo Section 10"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 7.975
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-024",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "06:00:00",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 08"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Local feeder",
+      "hours": 11.984
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-025",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "06:02:00",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 08"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Local feeder",
+      "hours": 16.06
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-026",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "06:04:00",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 08"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 8.777
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-027",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "06:06:00",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 08"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 13.905
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-028",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "08:08:16",
+      "source": "Customer Care Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 01"
+    },
+    "expected": {
+      "type": "Meter Management",
+      "office": "Meter Management Group",
+      "subtype": "Meter inspection",
+      "hours": 33.509
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-029",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "08:20:09",
+      "source": "Call Centre",
+      "category": "Industry",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 02"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Service connection",
+      "hours": 12.353
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-030",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "08:51:00",
+      "source": "Mobile Application",
+      "category": "Industry",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 15"
+    },
+    "expected": {
+      "type": "Meter Reading",
+      "office": "Billing Group",
+      "subtype": "Missed reading",
+      "hours": 56.876
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-031",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "09:03:21",
+      "source": "Website",
+      "category": "Agriculture",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 13"
+    },
+    "expected": {
+      "type": "Meter Management",
+      "office": "Meter Management Group",
+      "subtype": "Meter inspection",
+      "hours": 51.049
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-032",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "09:07:14",
+      "source": "WhatsApp",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 14"
+    },
+    "expected": {
+      "type": "Meter Reading",
+      "office": "Billing Group",
+      "subtype": "Reading check",
+      "hours": 30.914
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-033",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "09:27:43",
+      "source": "Customer Care Centre",
+      "category": "Agriculture",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 02",
+      "section_name": "Demo Section 03"
+    },
+    "expected": {
+      "type": "Meter Management",
+      "office": "Meter Management Group",
+      "subtype": "Meter inspection",
+      "hours": 26.86
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-034",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "11:22:44",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 06"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 7.442
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-035",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "20:30:33",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 16"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 6.109
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-036",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "21:40:47",
+      "source": "WhatsApp",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 05"
+    },
+    "expected": {
+      "type": "Meter Management",
+      "office": "Meter Management Group",
+      "subtype": "Display fault",
+      "hours": 73.579
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-037",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "21:41:04",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 07"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 4.325
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-038",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "22:08:11",
+      "source": "WhatsApp",
+      "category": "Industry",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 02",
+      "section_name": "Demo Section 04"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Voltage fluctuation",
+      "hours": 13.953
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-039",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "23:08:38",
+      "source": "WhatsApp",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 06",
+      "section_name": "Demo Section 11",
+      "reported_emergency": true
+    },
+    "expected": {
+      "type": "Emergency",
+      "office": "Section Office",
+      "subtype": "Sparking line",
+      "hours": 1.468
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-040",
+      "complaint_date": "2031-02-02",
+      "complaint_time": "23:15:15",
+      "source": "Social Media",
+      "category": "Agriculture",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 05",
+      "section_name": "Demo Section 09"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Voltage fluctuation",
+      "hours": 25.887
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-041",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "00:19:47",
+      "source": "Call Centre",
+      "category": "Agriculture",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 01"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 1.564
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-042",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "03:40:12",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 02"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Service connection",
+      "hours": 7.303
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-043",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "05:00:00",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 15"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Local feeder",
+      "hours": 23.639
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-044",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "05:02:00",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 15"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Local feeder",
+      "hours": 5.206
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-045",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "05:04:00",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 15"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 3.376
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-046",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "05:06:00",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 15"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 6.221
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-047",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "08:27:11",
+      "source": "E-Mail",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 05",
+      "section_name": "Demo Section 10"
+    },
+    "expected": {
+      "type": "Meter Reading",
+      "office": "Billing Group",
+      "subtype": "Missed reading",
+      "hours": 22.359
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-048",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "08:47:56",
+      "source": "Mobile Application",
+      "category": "Agriculture",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 02",
+      "section_name": "Demo Section 04"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Low voltage",
+      "hours": 23.173
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-049",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "08:58:28",
+      "source": "Website",
+      "category": "Agriculture",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 05"
+    },
+    "expected": {
+      "type": "Meter Management",
+      "office": "Meter Management Group",
+      "subtype": "Meter inspection",
+      "hours": 8.182
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-050",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "09:29:37",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 15"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 2.985
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-051",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "10:41:33",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 02",
+      "section_name": "Demo Section 03"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Local feeder",
+      "hours": 9.515
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-052",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "11:12:15",
+      "source": "Customer Care Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 07"
+    },
+    "expected": {
+      "type": "Meter Management",
+      "office": "Meter Management Group",
+      "subtype": "Meter inspection",
+      "hours": 23.654
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-053",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "11:19:55",
+      "source": "E-Mail",
+      "category": "Industry",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 08"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 7.334
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-054",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "12:05:52",
+      "source": "Website",
+      "category": "Commercial",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 16"
+    },
+    "expected": {
+      "type": "Billing Matters",
+      "office": "Billing Group",
+      "subtype": "Payment update",
+      "hours": 24.553
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-055",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "12:33:18",
+      "source": "E-Mail",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 06",
+      "section_name": "Demo Section 12"
+    },
+    "expected": {
+      "type": "Billing Matters",
+      "office": "Billing Group",
+      "subtype": "Payment update",
+      "hours": 44.373
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-056",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "13:37:09",
+      "source": "Website",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 05",
+      "section_name": "Demo Section 09"
+    },
+    "expected": {
+      "type": "Billing Matters",
+      "office": "Billing Group",
+      "subtype": "Incorrect amount",
+      "hours": 24.564
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-057",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "16:19:08",
+      "source": "Mobile Application",
+      "category": "Agriculture",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 06"
+    },
+    "expected": {
+      "type": "Meter Reading",
+      "office": "Billing Group",
+      "subtype": "Reading check",
+      "hours": 57.191
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-058",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "16:49:42",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 06",
+      "section_name": "Demo Section 11"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 6.519
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-059",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "17:11:09",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 14"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 3.348
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-060",
+      "complaint_date": "2031-02-03",
+      "complaint_time": "20:13:20",
+      "source": "Social Media",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 13"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Voltage fluctuation",
+      "hours": 19.267
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-061",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "00:21:51",
+      "source": "Mobile Application",
+      "category": "Agriculture",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 06",
+      "section_name": "Demo Section 12"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Low voltage",
+      "hours": 12.477
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-062",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "00:37:17",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 05",
+      "section_name": "Demo Section 09"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Voltage fluctuation",
+      "hours": 9.67
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-063",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "00:58:30",
+      "source": "Call Centre",
+      "category": "Commercial",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 02"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Service connection",
+      "hours": 7.589
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-064",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "01:46:46",
+      "source": "Mobile Application",
+      "category": "Commercial",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 14"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Voltage fluctuation",
+      "hours": 3.548
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-065",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "04:46:48",
+      "source": "Mobile Application",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 07"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Low voltage",
+      "hours": 35.523
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-066",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "06:00:00",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 06"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Local feeder",
+      "hours": 20.69
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-067",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "06:02:00",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 06"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Local feeder",
+      "hours": 16.827
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-068",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "06:04:00",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 06"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Local feeder",
+      "hours": 13.143
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-069",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "06:06:00",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 06"
+    },
+    "expected": {
+      "type": "Meter Management",
+      "office": "Meter Management Group",
+      "subtype": "Display fault",
+      "hours": 29.016
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-070",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "09:13:58",
+      "source": "Call Centre",
+      "category": "Commercial",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 16"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Service connection",
+      "hours": 2.542
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-071",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "09:24:16",
+      "source": "Customer Care Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 05",
+      "section_name": "Demo Section 10"
+    },
+    "expected": {
+      "type": "Meter Management",
+      "office": "Meter Management Group",
+      "subtype": "Meter inspection",
+      "hours": 245.517
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-072",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "10:07:16",
+      "source": "WhatsApp",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 02",
+      "section_name": "Demo Section 03",
+      "reported_emergency": true
+    },
+    "expected": {
+      "type": "Emergency",
+      "office": "Section Office",
+      "subtype": "Sparking line",
+      "hours": 1.568
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-073",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "10:08:38",
+      "source": "IVRS",
+      "category": "Commercial",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 06"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Service connection",
+      "hours": 5.192
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-074",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "12:07:24",
+      "source": "WhatsApp",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 13"
+    },
+    "expected": {
+      "type": "Meter Management",
+      "office": "Meter Management Group",
+      "subtype": "Display fault",
+      "hours": 26.55
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-075",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "12:42:58",
+      "source": "Demo Safety Line",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 01"
+    },
+    "expected": {
+      "type": "Emergency",
+      "office": "Section Office",
+      "subtype": "Exposed cable",
+      "hours": 1.064
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-076",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "12:50:15",
+      "source": "Website",
+      "category": "Commercial",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 06",
+      "section_name": "Demo Section 11"
+    },
+    "expected": {
+      "type": "Billing Matters",
+      "office": "Billing Group",
+      "subtype": "Incorrect amount",
+      "hours": 14.749
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-077",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "15:52:12",
+      "source": "Call Centre",
+      "category": "Commercial",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 02",
+      "section_name": "Demo Section 04"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Service connection",
+      "hours": 4.446
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-078",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "16:09:17",
+      "source": "Website",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 08"
+    },
+    "expected": {
+      "type": "Billing Matters",
+      "office": "Billing Group",
+      "subtype": "Incorrect amount",
+      "hours": 11.804
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-079",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "16:59:53",
+      "source": "Mobile Application",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 05"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Low voltage",
+      "hours": 6.403
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-080",
+      "complaint_date": "2031-02-04",
+      "complaint_time": "21:04:11",
+      "source": "Call Centre",
+      "category": "Industry",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 15"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 8.077
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-081",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "00:48:30",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 07"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Service connection",
+      "hours": 3.54
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-082",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "05:00:00",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 13"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Local feeder",
+      "hours": 11.834
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-083",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "05:02:00",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 13"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Local feeder",
+      "hours": 10.428
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-084",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "05:04:00",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 13"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 4.249
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-085",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "05:06:00",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 13"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 6.18
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-086",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "05:22:07",
+      "source": "Social Media",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 02",
+      "section_name": "Demo Section 03"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Low voltage",
+      "hours": 16.153
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-087",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "05:50:20",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 14"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 4.143
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-088",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "06:50:40",
+      "source": "Fuse Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 05",
+      "section_name": "Demo Section 10"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Service connection",
+      "hours": 7.654
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-089",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "07:08:59",
+      "source": "Demo Safety Line",
+      "category": "Commercial",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 02"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Low voltage",
+      "hours": 10.206
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-090",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "10:14:21",
+      "source": "E-Mail",
+      "category": "Commercial",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 05",
+      "section_name": "Demo Section 09"
+    },
+    "expected": {
+      "type": "Meter Reading",
+      "office": "Billing Group",
+      "subtype": "Reading check",
+      "hours": 57.467
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-091",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "10:30:15",
+      "source": "IVRS",
+      "category": "Industry",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 04",
+      "section_name": "Demo Section 08"
+    },
+    "expected": {
+      "type": "Meter Management",
+      "office": "Meter Management Group",
+      "subtype": "Display fault",
+      "hours": 62.446
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-092",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "10:32:05",
+      "source": "Mobile Application",
+      "category": "Agriculture",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 02",
+      "section_name": "Demo Section 04"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Low voltage",
+      "hours": 25.654
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-093",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "11:17:06",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 07",
+      "section_name": "Demo Section 13"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 7.065
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-094",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "11:23:11",
+      "source": "Demo Safety Line",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 06",
+      "section_name": "Demo Section 12",
+      "reported_emergency": true
+    },
+    "expected": {
+      "type": "Emergency",
+      "office": "Section Office",
+      "subtype": "Exposed cable",
+      "hours": 2.649
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-095",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "13:44:10",
+      "source": "IVRS",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 06"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 6.673
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-096",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "13:49:13",
+      "source": "Fuse Call Centre",
+      "category": "Commercial",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 01",
+      "sub_division_name": "Demo Subdivision 01",
+      "section_name": "Demo Section 01"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Fuse failure",
+      "hours": 8.411
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-097",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "14:18:34",
+      "source": "IVRS",
+      "category": "Commercial",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 03",
+      "sub_division_name": "Demo Subdivision 06",
+      "section_name": "Demo Section 11"
+    },
+    "expected": {
+      "type": "No Power Supply-Individual",
+      "office": "Section Office",
+      "subtype": "Service connection",
+      "hours": 4.494
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-098",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "15:14:12",
+      "source": "Customer Care Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "RURAL",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 16"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Voltage fluctuation",
+      "hours": 17.879
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-099",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "21:17:44",
+      "source": "Social Media",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 1",
+      "division_name": "Demo Division 02",
+      "sub_division_name": "Demo Subdivision 03",
+      "section_name": "Demo Section 05"
+    },
+    "expected": {
+      "type": "Supply Issues",
+      "office": "Section Office",
+      "subtype": "Low voltage",
+      "hours": 10.534
+    }
+  },
+  {
+    "intake": {
+      "complaint_id": "DEMO-100",
+      "complaint_date": "2031-02-05",
+      "complaint_time": "23:48:31",
+      "source": "Call Centre",
+      "category": "Domestic",
+      "segment_rural_urban": "URBAN",
+      "circle_name": "Demo Circle 2",
+      "division_name": "Demo Division 04",
+      "sub_division_name": "Demo Subdivision 08",
+      "section_name": "Demo Section 15"
+    },
+    "expected": {
+      "type": "No Power Supply-Area",
+      "office": "Section Office",
+      "subtype": "Transformer interruption",
+      "hours": 5.346
+    }
+  }
+]
