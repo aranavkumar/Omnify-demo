@@ -26,6 +26,16 @@ At **05:00**, a consumer reports a power cut in Demo Section 01. By **05:06**, f
 
 Omnify flags the possible outage, keeps each ticket traceable and shows the evidence to the officer. The officer decides what happens next. Customer care can follow the repair, and leadership can see where cases are stalling.
 
+# Omnify 
+-Consumer Grievance Intelligence for Electricity Distribution
+
+**Odisha Energy Innovation Hackathon 2027 · Problem Statement 6**
+
+Omnify turns structured electricity complaints into actionable recommendations: **what the complaint is, which office should handle it, how long resolution may take, and whether it needs urgent review.** It then supports the officer workflow from review and assignment through field work, verification, escalation and closure.
+ 
+>
+> **Human oversight:** Omnify is decision support. It does not dispatch crews, send messages, close cases or change utility records automatically.
+
 ## Walkthrough
 
 **[Open the demo][home]** &nbsp;·&nbsp; Employee ID `TPCODL-10427` &nbsp;·&nbsp; Password `123`
@@ -70,6 +80,117 @@ Switch to [Safety Officer][safety] and find the same ID in **Alert register**. A
 Sign in as [CEO][ceo]. Compare **Circle performance** and **Service risks**, then open **Decisions due**. Routine complaints stay with operational teams. Only cases escalated to the CEO enter this inbox, so an empty inbox is expected on a fresh start.
 
 </details>
+
+## What Omnify does
+
+Omnichannel complaint intake-Omnify brings complaints from the 1912 call centre, WhatsApp, mobile application and web portal into one unified system. Each complaint is converted into a standardised record while preserving its original ID, source and timestamp, ensuring consistent processing across all channels. This enables centralised tracking, intelligent analysis and smoother complaint management.
+
+| For every new complaint, Omnify provides | 
+| --- | 
+| **Complaint type and sub-type** (probabilities for seven types) 
+| **Responsible office** (the group that should resolve it)
+| **Resolution-time estimate** 
+| **Deadline assessment**
+| **Urgent-review flag** 
+| **Plain-language explanation** 
+| **Related reports in the same area and time window** 
+
+The officer system adds:
+
+- **14 role-based desks**, from Customer Care Executive and Lineman to Circle Head and CEO; territory and function access is enforced server-side.
+- **Case workflow:** review or override, assign, acknowledge, submit completed work, verify and close, or return for more work.
+- **Escalations:** role-based ladder with IST timers, checked by the server every ten seconds.
+- **Executive view:** aggregate performance, risk and a “Decisions due” inbox.
+- **Feedback:** officer reviews are saved for offline analysis; they do not automatically retrain models.
+
+## How it works
+
+### System architecture
+
+```mermaid
+flowchart LR
+    subgraph Browser["Browser"]
+        L["Landing page + 3D grid illustration"]
+        C["Officer console - 14 role desks"]
+    end
+
+    subgraph Server["Node.js service (no web framework)"]
+        H["HTTP + session auth<br/>src/server.mjs, console.mjs, auth.mjs"]
+        W["Workflow, queue, escalation timers<br/>src/workflow.mjs, queue.mjs"]
+        R["Related-report clustering<br/>src/related.mjs"]
+    end
+
+    subgraph ML["ml/runtime - inference"]
+        A["artifact.mjs<br/>integrity-checked model loader"]
+        M["model.mjs + trees.mjs<br/>features, tree scoring, recommend()"]
+        P["calibration, policy, operations, sla<br/>v0.9 corrections, alert policy, deadlines"]
+    end
+
+    DB[("PostgreSQL<br/>PGlite locally, native PG when hosted")]
+    ART[/".local/v09/model.json + report.json<br/>(trained model, not in git)"/]
+
+    L --> C
+    C <-->|"REST + cookie session"| H
+    H --> W
+    H --> R
+    H --> M
+    M --> A
+    A --> ART
+    M --> P
+    W <--> DB
+    H <--> DB
+```
+
+
+### Escalation ladder
+
+```mermaid
+flowchart LR
+    subgraph Field["Field and technical cases"]
+        direction LR
+        F1["Lineman"] --> F2["Section Manager / JE"] --> F3["SDO (electrical)"]
+    end
+    subgraph Commercial["Billing and metering cases"]
+        direction LR
+        C1["Billing / Meter Officer"] --> C2["SDO - Commercial"]
+    end
+    F3 --> D["Divisional Manager"]
+    C2 --> D
+    D --> E["Circle Head"]
+    E --> G1["Chief Operations"]
+    E --> G2["Chief Commercial"]
+    G1 --> CEO["CEO - Decisions due"]
+    G2 --> CEO
+```
+## The Machine Learning
+
+Omnify combines machine learning, operational rules and human oversight to turn incoming complaints into actionable recommendations.
+
+- **Unified Intake:** Processes complaints from multiple channels while preserving their original IDs, timestamps and sources.
+
+- **AI-Powered Predictions:** Identifies complaint categories, recommends the responsible office, estimates resolution time and flags potential emergencies.
+
+- **SLA Monitoring:** Checks applicable response-time rules and highlights complaints that require priority attention.
+
+- **Smart Workflow:** Supports assignment, acknowledgement, field updates, verification, closure and escalation across utility roles.
+
+- **Human-in-the-Loop:** Allows officers to review or override recommendations, with decisions recorded for auditing and future model improvement.
+  
+### Results 
+
+| Measure | Our Model |
+| --- | ---: |
+| Complaint-type accuracy | 66.40% |
+| Complaint macro-F1 | 47.14% |
+| Office accuracy | 98.65% |
+| Office macro-F1 | 73.36% |
+| Mean absolute resolution-time error | 89.61 h |
+| Median absolute resolution-time error | 19.43 h |
+| Estimate within 24 h of observed closure | 55.90% |
+| Upper (P90) estimate coverage | 97.53% |
+| Emergencies reaching urgent review | 143 of 225 (recall 63.56%) |
+| Urgent-review precision | 3.30% |
+
 
 ## Desks
 
