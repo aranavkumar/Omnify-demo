@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://pseudodev-omnify-demo.onrender.com/"><img src="docs/omnify-grid.svg" width="100%" alt="Omnify by PseudoDev — One complaint. Every desk in sync. Open the live demo."></a>
+  <a href="https://omnify-demo2.vercel.app/"><img src="docs/omnify-grid.svg" width="100%" alt="Omnify by PseudoDev — One complaint. Every desk in sync. Open the live demo."></a>
 </p>
 
 <h1 align="center">Consumer Grievance Intelligence System</h1>
 <p align="center">Odisha Energy Innovation Hackathon 2027 &nbsp;·&nbsp; PS 06 &nbsp;·&nbsp; Student category</p>
 
 <p align="center">
-  <a href="https://pseudodev-omnify-demo.onrender.com/"><strong>▶ Launch Omnify</strong></a> &nbsp; &nbsp;·&nbsp; &nbsp;
-  <a href="https://pseudodev-omnify-demo.onrender.com/login"><strong>Officer login ↗</strong></a> &nbsp; &nbsp;·&nbsp; &nbsp;
-  <a href="https://pseudodev-omnify-demo.onrender.com/grid"><strong>Explore the 3D grid ↗</strong></a>
+  <a href="https://omnify-demo2.vercel.app/"><strong>▶ Launch Omnify</strong></a> &nbsp; &nbsp;·&nbsp; &nbsp;
+  <a href="https://omnify-demo2.vercel.app/login"><strong>Officer login ↗</strong></a> &nbsp; &nbsp;·&nbsp; &nbsp;
+  <a href="https://omnify-demo2.vercel.app/grid"><strong>Explore the 3D grid ↗</strong></a>
 </p>
 
 <table align="center">
@@ -43,7 +43,7 @@ Omnify turns structured electricity complaints into actionable recommendations: 
 Each role link opens the login page with that desk selected. Open roles in separate tabs to watch one ticket move between officers.
 
 > [!NOTE]
-> Everyone shares the same **100 fictional starting cases**. Use invented notes only. Render can take about a minute to wake up. A restart restores the starting cases and clears changes. There is no live utility connection.
+> Each browser profile starts with **100 fictional cases**. Open roles in separate tabs of the same browser profile to share updates. Choose **Reset demo** to restore all 100 cases in that profile. Use invented notes only. There is no live utility connection.
 
 <details open>
 <summary><strong>01 &nbsp; Four calls, one possible outage</strong> &nbsp; · &nbsp; DEMO-003 to DEMO-006</summary>
@@ -194,7 +194,7 @@ Omnify combines machine learning, operational rules and human oversight to turn 
 
 ## Desks
 
-Choose a role to open its sign-in page. The server checks both the officer’s function and service area. The links below use the areas from the walkthrough.
+Choose a role to open its sign-in page. The demo filters each desk by role and service area. The links below use the areas from the walkthrough.
 
 | Responsibility | Open a desk | What to try |
 | --- | --- | --- |
@@ -209,7 +209,7 @@ Choose a role to open its sign-in page. The server checks both the officer’s f
 <details>
 <summary><strong>Trace an escalation through the utility</strong></summary>
 
-Escalation adds a supervisor while the assigned officer keeps ownership. A supervisor can acknowledge a case, give directions and clear the escalation. The server checks officer-set timers every ten seconds.
+Escalation adds a supervisor while the assigned officer keeps ownership. A supervisor can acknowledge a case, give directions and clear the escalation. The web demo checks timers while a dashboard is active and catches up when you reopen it.
 
 ```mermaid
 flowchart TD
@@ -271,6 +271,8 @@ Five positive examples are too few to establish real-world emergency performance
 
 ## Architecture
 
+The diagram describes the server version in this repository. The [live Vercel demo][home] runs the synthetic models in your browser and saves changes in IndexedDB.
+
 ```mermaid
 flowchart LR
     A["Officer dashboards"] <-->|HTTPS| B["Node.js API"]
@@ -331,9 +333,9 @@ Restart the server after rebuilding.
 <details>
 <summary><strong>Hosting and verification</strong></summary>
 
-The [Render Blueprint](render.yaml) runs one free Node.js web service in Singapore. Render provides the hostname and port. The hosted app accepts writes from its HTTPS origin and uses secure session cookies. The shared sign-in is for demonstrations only.
+The [live demo][home] is a static Vercel deployment. The demo login selects a role for each tab. Changes stay in this browser profile and are cleared when you reset the demo or clear site data.
 
-Deploy code updates manually from `main`. The build runs [demo tests](test/demo.test.mjs) and [workflow tests](test/workflow.test.mjs) before startup. The [health endpoint](https://pseudodev-omnify-demo.onrender.com/health) reports the synthetic flag, starting case count and model version.
+The [server deployment configuration](render.yaml) remains available for a shared workspace. Run the [demo tests](test/demo.test.mjs) and [workflow tests](test/workflow.test.mjs) with `npm test` to verify the server version.
 
 </details>
 
@@ -352,18 +354,18 @@ Deploy code updates manually from `main`. The build runs [demo tests](test/demo.
 
 <p align="center"><strong>PseudoDev</strong> &nbsp;·&nbsp; Application Z2G7-91QB &nbsp;·&nbsp; <a href="#walkthrough">Return to the walkthrough ↑</a></p>
 
-[home]: https://pseudodev-omnify-demo.onrender.com/
-[care]: https://pseudodev-omnify-demo.onrender.com/login?role=care
-[je]: https://pseudodev-omnify-demo.onrender.com/login?role=je&area=0
-[line]: https://pseudodev-omnify-demo.onrender.com/login?role=line&area=0
-[billing]: https://pseudodev-omnify-demo.onrender.com/login?role=billing&area=5
-[meter]: https://pseudodev-omnify-demo.onrender.com/login?role=meter&area=5
-[safety]: https://pseudodev-omnify-demo.onrender.com/login?role=safety
-[regulatory]: https://pseudodev-omnify-demo.onrender.com/login?role=regulatory
-[sdo]: https://pseudodev-omnify-demo.onrender.com/login?role=sdo&area=0
-[sales]: https://pseudodev-omnify-demo.onrender.com/login?role=sales&area=5
-[division]: https://pseudodev-omnify-demo.onrender.com/login?role=division&area=5
-[circle]: https://pseudodev-omnify-demo.onrender.com/login?role=circle&area=0
-[operations]: https://pseudodev-omnify-demo.onrender.com/login?role=operations
-[commercial]: https://pseudodev-omnify-demo.onrender.com/login?role=commercial
-[ceo]: https://pseudodev-omnify-demo.onrender.com/login?role=ceo
+[home]: https://omnify-demo2.vercel.app/
+[care]: https://omnify-demo2.vercel.app/login?role=care
+[je]: https://omnify-demo2.vercel.app/login?role=je&area=0
+[line]: https://omnify-demo2.vercel.app/login?role=line&area=0
+[billing]: https://omnify-demo2.vercel.app/login?role=billing&area=5
+[meter]: https://omnify-demo2.vercel.app/login?role=meter&area=5
+[safety]: https://omnify-demo2.vercel.app/login?role=safety
+[regulatory]: https://omnify-demo2.vercel.app/login?role=regulatory
+[sdo]: https://omnify-demo2.vercel.app/login?role=sdo&area=0
+[sales]: https://omnify-demo2.vercel.app/login?role=sales&area=5
+[division]: https://omnify-demo2.vercel.app/login?role=division&area=5
+[circle]: https://omnify-demo2.vercel.app/login?role=circle&area=0
+[operations]: https://omnify-demo2.vercel.app/login?role=operations
+[commercial]: https://omnify-demo2.vercel.app/login?role=commercial
+[ceo]: https://omnify-demo2.vercel.app/login?role=ceo
